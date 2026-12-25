@@ -1,0 +1,2 @@
+before desktop scrollY= 700 nav= {'x': 0, 'y': -700, 'width': 1440, 'height': 60} position= relative
+before mobile scrollY= 700 nav= {'x': 0, 'y': -700, 'width': 390, 'height': 41} position= relative

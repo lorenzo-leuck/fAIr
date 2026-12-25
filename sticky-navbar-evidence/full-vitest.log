@@ -1,0 +1,516 @@
+$ vitest --run
+
+ RUN  v3.2.7 /workspace/scratch/47740e0f98bf/fair/frontend
+
+stderr | src/features/try-fair/components/model-picker/__tests__/sample-badge.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/hooks/__tests__/use-try-fair-params.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/__tests__/try-fair-sidebar.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/imagery/__tests__/geojson-input-panel.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/model-picker/__tests__/advanced-model-picker.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/imagery/__tests__/imagery-location-modal.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/__tests__/start-mapping-tour.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/model-picker/__tests__/recent-imageries.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/hooks/__tests__/use-try-fair-params.test.tsx (77 tests) 1126ms
+ ✓ src/features/try-fair/components/__tests__/start-mapping-tour.test.tsx (34 tests) 1160ms
+ ✓ src/features/try-fair/components/imagery/__tests__/geojson-input-panel.test.tsx (13 tests) 1516ms
+   ✓ GeoJSONInputPanel > fetches the edited tags, counts each one and applies them  506ms
+   ✓ GeoJSONInputPanel > searches the map requests, shows more of them and clears the chosen one  454ms
+stderr | src/features/try-fair/components/__tests__/advanced-settings-panel.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/utils/__tests__/prediction-history.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/hooks/__tests__/use-fair-predict.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/utils/__tests__/prediction-history.test.tsx (28 tests) 836ms
+   ✓ prediction history panel > shows newest first, highlights only the active run, and restores the clicked snapshot  443ms
+ ✓ src/features/try-fair/components/model-picker/__tests__/advanced-model-picker.test.tsx (20 tests) 2703ms
+   ✓ advanced model picker > repeats the pager below the list on phones and scrolls back up from it  579ms
+ ✓ src/features/try-fair/components/__tests__/try-fair-sidebar.test.tsx (25 tests) 2873ms
+   ✓ TryFairSidebar Advanced Settings > says why Map is off when the results are already up to date  313ms
+ ✓ src/features/try-fair/components/__tests__/advanced-settings-panel.test.tsx (21 tests) 1985ms
+   ✓ AdvancedSettingsPanel > turns hover details off at once, without Apply, and remembers it  367ms
+ ✓ src/features/try-fair/hooks/__tests__/use-fair-predict.test.tsx (13 tests) 1142ms
+ ✓ src/features/try-fair/components/model-picker/__tests__/sample-badge.test.tsx (16 tests) 1807ms
+   ✓ sample card badge > starts the tour for the tab on screen from How it works  379ms
+ ✓ src/features/try-fair/components/model-picker/__tests__/recent-imageries.test.tsx (19 tests) 1852ms
+   ✓ Recent imagery > keeps Samples first and opens the tab for the active selection  484ms
+stderr | src/features/user-profile/components/map-requests/__tests__/result-filters-panel.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/model-picker/__tests__/training-dataset.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/map/__tests__/prediction-legends.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/user-profile/components/map-requests/__tests__/result-filters-panel.test.tsx (6 tests) 589ms
+   ✓ ResultFiltersPanel > reports how many features are shown  396ms
+stderr | src/features/try-fair/components/imagery/__tests__/imagery-search-panel.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/components/model-picker/__tests__/training-dataset.test.tsx (5 tests) 855ms
+   ✓ TrainingDataset > shows the name without a link when the dataset is hidden from the user  325ms
+   ✓ TrainingDataset > shows the name without a link when only a similar id comes back  313ms
+stderr | src/components/layouts/footer/__tests__/footer.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/feedback/hooks/__tests__/use-feature-feedback.test.tsx (17 tests) 693ms
+stderr | src/features/feedback/components/__tests__/mobile-results-panel.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/components/imagery/__tests__/imagery-search-panel.test.tsx (11 tests) 662ms
+ ✓ src/features/feedback/components/__tests__/mobile-results-panel.test.tsx (5 tests) 407ms
+stderr | src/features/try-fair/components/__tests__/try-fair-nav-links.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/model-picker/__tests__/model-details-sample-area.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/components/layouts/footer/__tests__/footer.test.tsx > Footer > opens the contact address in the mail client, not a new tab
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+stderr | src/features/feedback/components/__tests__/results-summary.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/components/__tests__/try-fair-nav-links.test.tsx (5 tests) 507ms
+   ✓ StartMappingNavlinks > names the icon-only Share button  304ms
+ ✓ src/components/layouts/footer/__tests__/footer.test.tsx (8 tests) 882ms
+   ✓ Footer > opens the contact address in the mail client, not a new tab  391ms
+ ✓ src/features/try-fair/components/model-picker/__tests__/model-details-sample-area.test.tsx (3 tests) 261ms
+ ✓ src/features/feedback/components/__tests__/results-summary.test.tsx (6 tests) 451ms
+stderr | src/features/try-fair/components/model-picker/__tests__/model-details-training.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/app/routes/__tests__/map-request-result.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/components/imagery/__tests__/imagery-location-modal.test.tsx (80 tests | 1 skipped) 7187ms
+   ✓ ImageryLocationDialog (expanded=false) > walking the input tabs > drops the kept choices when the dialog closes  315ms
+stderr | src/features/try-fair/components/start-mapping/__tests__/map-large-area-modal.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/mobile/__tests__/mobile-map-toolbar.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/components/model-picker/__tests__/model-details-training.test.tsx (8 tests) 602ms
+stderr | src/features/try-fair/hooks/__tests__/use-try-fair-imagery.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/hooks/__tests__/use-try-fair-imagery.test.ts (12 tests) 130ms
+stderr | src/features/try-fair/components/map/__tests__/try-fair-map.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/components/mobile/__tests__/mobile-map-toolbar.test.tsx (7 tests) 441ms
+stderr | src/app/routes/__tests__/map-request-result.test.tsx > MapRequestResultPage marking > lets a signed-in user mark a building damage result
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+stderr | src/components/ui/tooltip/__tests__/tooltip.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/app/routes/__tests__/map-request-result.test.tsx (7 tests) 736ms
+   ✓ ResultInfoCard model > opens the model details in Advanced mode, without the use action  344ms
+ ✓ src/features/try-fair/components/start-mapping/__tests__/map-large-area-modal.test.tsx (5 tests) 549ms
+   ✓ MapLargeAreaModal > shows the sidebar's Model input row and opens Model input with the drawn area  384ms
+ ✓ src/features/try-fair/components/map/__tests__/prediction-legends.test.tsx (9 tests) 539ms
+ ✓ src/components/ui/tooltip/__tests__/tooltip.test.tsx (11 tests) 273ms
+stderr | src/features/try-fair/components/model-picker/__tests__/model-picker-badges.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/__tests__/mapping-mode.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/components/model-picker/__tests__/model-picker-badges.test.tsx (11 tests) 322ms
+ ✓ src/features/try-fair/components/__tests__/map-unavailable-notice.test.tsx (5 tests) 379ms
+   ✓ MapUnavailableNotice > explains that Map is off and points to the model picker  307ms
+stderr | src/features/try-fair/components/__tests__/mapping-mode.test.tsx > MappingMode trigger > is a button the keyboard can focus
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/features/try-fair/components/__tests__/mapping-mode.test.tsx (10 tests) 506ms
+stderr | src/features/try-fair/components/map/__tests__/try-fair-swipe.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/model-picker/__tests__/model-details-evaluation-area.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/map/__tests__/comparison-legend.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/components/map/__tests__/try-fair-map.test.tsx (14 tests) 536ms
+stderr | src/features/feedback/components/__tests__/feature-feedback-popup.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/components/map/__tests__/comparison-legend.test.tsx (3 tests) 319ms
+ ✓ src/features/try-fair/components/model-picker/__tests__/model-details-evaluation-area.test.tsx (6 tests) 403ms
+ ✓ src/features/try-fair/components/map/__tests__/try-fair-swipe.test.tsx (12 tests) 313ms
+stderr | src/features/user-profile/components/overview/__tests__/map-requests-table.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/user-profile/components/overview/__tests__/map-request-card-list.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/feedback/components/__tests__/feature-feedback-popup.test.tsx (4 tests) 451ms
+ ✓ src/features/try-fair/hooks/__tests__/use-oam-item.test.ts (5 tests) 391ms
+stderr | src/features/try-fair/components/map/__tests__/prediction-feature-details.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/model-picker/__tests__/no-samples.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/user-profile/components/overview/__tests__/map-request-card-list.test.tsx (9 tests) 278ms
+stderr | src/features/user-profile/components/map-requests/__tests__/map-requests-header.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/components/map/__tests__/prediction-feature-details.test.tsx (8 tests) 218ms
+stderr | src/components/map/controls/__tests__/control-labels.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/user-profile/components/map-requests/__tests__/map-requests-header.test.tsx > MapRequestsHeader > on phones shows Back and the title, without the mode switch
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/features/user-profile/components/map-requests/__tests__/map-requests-header.test.tsx (2 tests) 200ms
+stderr | src/features/try-fair/hooks/__tests__/use-model-input-memory.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/model-picker/__tests__/model-details-accuracy.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/user-profile/components/overview/__tests__/map-requests-table.test.tsx (1 test) 320ms
+   ✓ MapRequestsTable > keeps the pinned progress open and uses the latest actions when the list refreshes  319ms
+ ✓ src/features/try-fair/hooks/__tests__/use-model-input-memory.test.ts (10 tests) 271ms
+ ✓ src/components/map/controls/__tests__/control-labels.test.tsx (2 tests) 297ms
+ ✓ src/features/try-fair/components/model-picker/__tests__/model-details-accuracy.test.tsx (5 tests) 432ms
+stderr | src/features/try-fair/components/imagery/__tests__/choose-imagery-source.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/user-profile/components/overview/__tests__/recent-mapping-card.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/app/routes/profile/__tests__/settings.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/components/ui/drawer/__tests__/map-bottom-sheet.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/components/imagery/__tests__/choose-imagery-source.test.tsx (6 tests) 234ms
+stderr | src/features/try-fair/components/imagery/__tests__/location-search.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/components/ui/drawer/__tests__/map-bottom-sheet.test.tsx (7 tests) 345ms
+stderr | src/features/user-profile/components/overview/__tests__/recent-mapping-card.test.tsx > RecentMappingCard > shows the latest activity imagery and links to its protected project
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/features/user-profile/components/overview/__tests__/recent-mapping-card.test.tsx (1 test) 198ms
+ ✓ src/features/try-fair/components/model-picker/__tests__/no-samples.test.tsx (2 tests) 485ms
+   ✓ Try samples with no samples > keeps the message and offers to set up your own  410ms
+stderr | src/features/try-fair/components/imagery/__tests__/custom-imagery-form.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/app/routes/profile/__tests__/settings.test.tsx (2 tests) 156ms
+stderr | src/features/user-profile/components/map-requests/__tests__/map-request-result-swipe.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/user-profile/components/overview/__tests__/overview-mapping.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/components/imagery/__tests__/location-search.test.tsx (8 tests) 524ms
+stderr | src/components/shared/__tests__/protected-route.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/modals/__tests__/share-project-modal.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/components/imagery/__tests__/custom-imagery-form.test.tsx (6 tests) 160ms
+ ✓ src/features/try-fair/components/__tests__/mapping-project-autosave.test.tsx (10 tests) 187ms
+stderr | src/app/routes/__tests__/projects.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/components/shared/__tests__/protected-route.test.tsx > ProtectedRoute session resolution > waits for authentication before rendering protected content or sign-in (authenticated=true)
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+stderr | src/app/routes/__tests__/projects.test.tsx > Saved Try fAIr project > waits for the saved state before mounting the workspace
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/shared/__tests__/protected-route.test.tsx (2 tests) 188ms
+stderr | src/features/user-profile/components/overview/__tests__/overview-mapping.test.tsx > overview mapping history > shows only the remaining activities in the recent list
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/features/user-profile/components/overview/__tests__/overview-mapping.test.tsx (3 tests) 265ms
+stderr | src/features/try-fair/components/modals/__tests__/share-project-modal.test.tsx > ShareProjectModal > shares a protected project through the public Try fAIr route
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/app/routes/__tests__/projects.test.tsx (4 tests) 263ms
+ ✓ src/features/try-fair/components/modals/__tests__/share-project-modal.test.tsx (3 tests) 163ms
+ ✓ src/features/user-profile/components/map-requests/__tests__/map-request-result-swipe.test.tsx (6 tests) 248ms
+stderr | src/features/try-fair/components/model-picker/__tests__/model-details-header.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/user-profile/components/__tests__/user-sidebar.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/user-profile/components/__tests__/user-sidebar.test.tsx > UserSidebar (mobile menu) > lists Settings with the other pages and shows the community card
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/features/user-profile/components/__tests__/user-sidebar.test.tsx (2 tests) 171ms
+ ✓ src/features/try-fair/components/model-picker/__tests__/model-details-header.test.tsx (4 tests) 271ms
+stderr | src/features/try-fair/components/__tests__/model-input-row.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/hooks/__tests__/use-imagery-footprint.test.tsx (3 tests) 136ms
+ ✓ src/app/providers/__tests__/auth-provider.test.tsx (22 tests) 125ms
+stderr | src/app/routes/__tests__/not-found.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/user-profile/components/__tests__/profile-page-title.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/components/__tests__/model-input-row.test.tsx (3 tests) 150ms
+stderr | src/features/feedback/components/__tests__/feature-feedback-layer.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/app/routes/__tests__/not-found.test.tsx > PageNotFound > sends the user home from /ai-models/3, a hidden page
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/app/routes/__tests__/not-found.test.tsx (2 tests) 233ms
+ ✓ src/features/user-profile/components/__tests__/profile-page-title.test.tsx (3 tests) 332ms
+ ✓ src/features/feedback/components/__tests__/feature-feedback-layer.test.tsx (17 tests) 330ms
+stderr | src/features/try-fair/components/imagery/__tests__/oam-imagery-map.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/map/__tests__/draggable-grid.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/components/imagery/__tests__/oam-imagery-map.test.tsx (6 tests) 123ms
+stderr | src/features/try-fair/components/map/__tests__/try-fair-prediction-results.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/user-profile/components/map-requests/__tests__/use-result-features.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/components/layouts/navbar/__tests__/mobile-account-menu.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/map/__tests__/draggable-grid.test.tsx > TryFairDraggableGrid hover details > shows a prediction's details on hover by default
+`NaN` is an invalid value for the `left` css style property.
+
+ ✓ src/features/try-fair/components/map/__tests__/draggable-grid.test.tsx (5 tests) 170ms
+ ✓ src/features/try-fair/hooks/__tests__/use-imagery-modal-map.test.ts (2 tests) 28ms
+ ✓ src/features/try-fair/components/map/__tests__/try-fair-prediction-results.test.tsx (7 tests) 51ms
+ ✓ src/components/layouts/navbar/__tests__/mobile-account-menu.test.tsx (2 tests) 270ms
+stderr | src/components/shared/__tests__/made-with-love.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/components/shared/__tests__/made-with-love.test.tsx > MadeWithLove > reads as one sentence with a labelled heart
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/shared/__tests__/made-with-love.test.tsx (1 test) 156ms
+ ✓ src/features/try-fair/hooks/__tests__/use-imagery-country.test.tsx (2 tests) 127ms
+ ✓ src/features/try-fair/hooks/__tests__/use-open-picker-on-landing.test.tsx (7 tests) 54ms
+stderr | src/features/try-fair/hooks/__tests__/use-map-large-area.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/app/routes/profile/__tests__/offline-predictions.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/hooks/__tests__/use-show-hover-details.test.ts (3 tests) 109ms
+ ✓ src/features/user-profile/components/map-requests/__tests__/use-result-features.test.tsx (2 tests) 131ms
+stderr | src/features/user-profile/components/overview/__tests__/mapping-history-list.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/hooks/__tests__/use-toast-notification.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/hooks/__tests__/use-toast-notification.test.ts (2 tests) 76ms
+stderr | src/app/routes/profile/__tests__/offline-predictions.test.tsx > Map Requests empty state > says where map requests come from and links to Start Mapping
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/app/routes/profile/__tests__/offline-predictions.test.tsx (3 tests) 152ms
+stderr | src/features/user-profile/components/overview/__tests__/mapping-history-list.test.tsx > MappingHistoryList > shows each project's name and feature, linking to the project
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/features/user-profile/components/overview/__tests__/mapping-history-list.test.tsx (1 test) 232ms
+ ✓ src/features/try-fair/hooks/__tests__/use-map-large-area.test.tsx (16 tests) 208ms
+stderr | src/components/__tests__/learn/video-player-modal.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/api/__tests__/model-input-sources.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/api/__tests__/model-input-sources.test.ts (12 tests) 79ms
+stderr | src/utils/__tests__/geo/geometry-utils.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/hooks/__tests__/use-tour-progress.test.tsx (11 tests) 71ms
+stderr | src/features/try-fair/components/model-picker/__tests__/model-card-extras.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/components/__tests__/learn/video-player-modal.test.tsx (1 test) 139ms
+ ✓ src/features/try-fair/utils/__tests__/model-switch-imagery.test.ts (11 tests) 21ms
+ ✓ src/features/try-fair/components/model-picker/__tests__/model-card-extras.test.ts (41 tests) 123ms
+ ✓ src/utils/__tests__/geo/geometry-utils.test.ts (13 tests) 52ms
+stderr | src/components/layouts/navbar/__tests__/navbar-links.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/components/imagery/__tests__/model-input-preview-map.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/hooks/__tests__/use-setup-tour-imagery.test.tsx (9 tests) 77ms
+stderr | src/components/layouts/navbar/__tests__/navbar-links.test.tsx > NavBarLinks > links every visitor to Start Mapping first
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/layouts/navbar/__tests__/navbar-links.test.tsx (1 test) 185ms
+stderr | src/features/try-fair/components/model-picker/__tests__/model-picker-label.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/hooks/__tests__/use-login.test.ts (3 tests) 37ms
+stderr | src/features/try-fair/hooks/__tests__/use-imagery-mapping-model.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/hooks/__tests__/use-imagery-mapping-model.test.ts (14 tests) 100ms
+stderr | src/components/layouts/navbar/hooks/__tests__/use-navbar-state.test.tsx > Dashboard button > uses route /try-fair and authentication true to show Dashboard true
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/layouts/navbar/hooks/__tests__/use-navbar-state.test.tsx (32 tests) 148ms
+ ✓ src/features/feedback/hooks/__tests__/use-feedback-flow.test.ts (2 tests) 24ms
+ ✓ src/hooks/__tests__/use-map-instance.test.tsx (3 tests) 84ms
+ ✓ src/hooks/__tests__/use-breakpoint.test.ts (4 tests) 50ms
+ ✓ src/features/try-fair/components/imagery/__tests__/model-input-preview-map.test.tsx (2 tests) 94ms
+ ✓ src/features/try-fair/components/model-picker/__tests__/model-picker-label.test.tsx (1 test) 44ms
+stderr | src/features/try-fair/hooks/__tests__/use-tile-grid.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/hooks/__tests__/use-click-outside.test.ts (3 tests) 58ms
+ ✓ src/features/try-fair/utils/__tests__/imagery-footprint.test.ts (17 tests) 61ms
+stderr | src/features/try-fair/utils/__tests__/prediction-classes.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/hooks/__tests__/use-tile-grid.test.tsx (1 test) 29ms
+ ✓ src/features/try-fair/utils/__tests__/prediction-classes.test.ts (17 tests) 50ms
+ ✓ src/components/map/layers/__tests__/tile-boundaries.test.tsx (4 tests) 73ms
+ ✓ src/features/try-fair/components/model-picker/__tests__/model-links-usage.test.ts (10 tests) 72ms
+ ✓ src/hooks/__tests__/use-update-url.test.ts (1 test) 26ms
+ ✓ src/config/__tests__/env.test.ts (7 tests) 35ms
+ ✓ src/hooks/__tests__/use-screen-size.test.ts (4 tests) 27ms
+ ✓ src/features/try-fair/hooks/__tests__/use-keep-history-across-sign-in.test.tsx (4 tests) 46ms
+stderr | src/hooks/__tests__/use-tileservice.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/utils/__tests__/date-utils.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/api/__tests__/features-to-map.test.ts (8 tests) 10ms
+ ✓ src/features/try-fair/api/__tests__/hot-imagery.test.ts (16 tests) 25ms
+ ✓ src/utils/__tests__/number-utils.test.ts (21 tests) 22ms
+ ✓ src/hooks/__tests__/use-tileservice.test.ts (1 test) 29ms
+ ✓ src/utils/__tests__/date-utils.test.ts (15 tests) 52ms
+ ✓ src/utils/__tests__/general-utils.test.ts (16 tests) 28ms
+ ✓ src/features/try-fair/hooks/__tests__/use-results-beside-legend.test.ts (2 tests) 66ms
+ ✓ src/features/feedback/api/__tests__/feedback.test.ts (3 tests) 9ms
+ ✓ src/hooks/__tests__/use-history.test.ts (2 tests) 45ms
+ ✓ src/features/try-fair/utils/__tests__/model-imagery.test.ts (7 tests) 6ms
+stderr | src/features/try-fair/api/__tests__/wait-for-model.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/hooks/__tests__/use-clear-on-history-navigation.test.ts (2 tests) 28ms
+ ✓ src/features/try-fair/api/__tests__/wait-for-model.test.ts (5 tests) 19ms
+stderr | src/services/__tests__/auth.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/utils/__tests__/aoi-file.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/services/__tests__/auth.test.ts (8 tests) 51ms
+ ✓ src/features/try-fair/utils/__tests__/aoi-file.test.ts (3 tests) 7ms
+ ✓ src/config/__tests__/config.test.ts (13 tests) 4ms
+ ✓ src/features/try-fair/components/imagery/__tests__/session-cached-source.test.ts (4 tests) 7ms
+stderr | src/features/try-fair/utils/__tests__/model-input-names.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/feedback/utils/__tests__/feature-feedback.test.ts (10 tests) 20ms
+ ✓ src/features/try-fair/utils/__tests__/model-input-names.test.ts (10 tests) 20ms
+ ✓ src/features/user-profile/components/map-requests/__tests__/result-filters.test.ts (7 tests) 6ms
+ ✓ src/utils/__tests__/regex-utils.test.ts (7 tests) 5ms
+stderr | src/features/try-fair/utils/__tests__/restore-project.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/features/try-fair/utils/__tests__/model-inputs.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/utils/__tests__/restore-project.test.ts (4 tests) 6ms
+ ✓ src/services/__tests__/react-query.test.ts (2 tests) 3ms
+ ✓ src/features/try-fair/utils/__tests__/model-inputs.test.ts (5 tests) 9ms
+ ✓ src/features/try-fair/utils/__tests__/polygon-output.test.ts (5 tests) 16ms
+ ✓ src/features/try-fair/utils/__tests__/tour-store.test.ts (3 tests) 7ms
+stderr | src/features/try-fair/components/model-picker/__tests__/model-details-defaults.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/models/api/__tests__/factory.test.ts (2 tests) 4ms
+ ✓ src/features/try-fair/utils/__tests__/ground-size.test.ts (3 tests) 7ms
+ ✓ src/constants/__tests__/general.test.ts (11 tests) 6ms
+ ✓ src/features/try-fair/utils/__tests__/predict-error.test.ts (5 tests) 3ms
+ ✓ src/services/__tests__/hanko-sign-in.test.ts (2 tests) 12ms
+stderr | src/features/try-fair/utils/__tests__/helpers.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/components/model-picker/__tests__/model-details-defaults.test.ts (4 tests) 8ms
+ ✓ src/features/try-fair/utils/__tests__/helpers.test.ts (4 tests) 6ms
+stderr | src/features/user-profile/api/__tests__/factory.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/user-profile/components/overview/__tests__/map-request-fields.test.ts (2 tests) 5ms
+ ✓ src/features/try-fair/utils/__tests__/overrides-match-defaults.test.ts (3 tests) 6ms
+ ✓ src/hooks/__tests__/get-slidesperscreen.test.ts (4 tests) 3ms
+ ✓ src/features/try-fair/utils/__tests__/feature-display-name.test.ts (2 tests) 6ms
+stderr | src/features/user-profile/components/map-requests/__tests__/map-request-result-map.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/user-profile/api/__tests__/factory.test.ts (4 tests) 4ms
+stderr | src/features/try-fair/api/__tests__/inference-params.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/api/__tests__/inference-params.test.ts (1 test) 3ms
+stderr | src/features/try-fair/utils/__tests__/map-fit-padding.test.ts
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/features/try-fair/utils/__tests__/map-fit-padding.test.ts (1 test) 8ms
+ ✓ src/features/user-profile/components/map-requests/__tests__/map-request-result-map.test.ts (2 tests) 3ms
+
+ Test Files  144 passed (144)
+      Tests  1209 passed | 1 skipped (1210)
+   Start at  15:43:14
+   Duration  46.28s (transform 13.85s, setup 12.29s, collect 145.65s, tests 47.84s, environment 88.91s, prepare 18.04s)
+

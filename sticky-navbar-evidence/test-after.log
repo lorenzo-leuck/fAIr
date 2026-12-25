@@ -1,0 +1,27 @@
+$ vitest --run src/components/layouts/navbar
+
+ RUN  v3.2.7 /workspace/scratch/47740e0f98bf/fair/frontend
+
+stderr | src/components/layouts/navbar/__tests__/mobile-account-menu.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+stderr | src/components/layouts/navbar/hooks/__tests__/use-navbar-state.test.tsx > Dashboard button > uses route /try-fair and authentication true to show Dashboard true
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/layouts/navbar/hooks/__tests__/use-navbar-state.test.tsx (32 tests) 58ms
+stderr | src/components/layouts/navbar/__tests__/navbar-links.test.tsx
+Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+
+ ✓ src/components/layouts/navbar/__tests__/mobile-account-menu.test.tsx (2 tests) 142ms
+stderr | src/components/layouts/navbar/__tests__/navbar-links.test.tsx > NavBarLinks > links every visitor to Start Mapping first
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/layouts/navbar/__tests__/navbar-links.test.tsx (1 test) 71ms
+
+ Test Files  3 passed (3)
+      Tests  35 passed (35)
+   Start at  15:43:08
+   Duration  2.93s (transform 1.42s, setup 175ms, collect 5.70s, tests 271ms, environment 1.06s, prepare 280ms)
+

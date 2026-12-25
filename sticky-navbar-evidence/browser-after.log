@@ -1,0 +1,2 @@
+after desktop scrollY= 700 nav= {'x': 0, 'y': 0, 'width': 1440, 'height': 60} position= sticky
+after mobile scrollY= 700 nav= {'x': 0, 'y': 0, 'width': 390, 'height': 41} position= sticky
